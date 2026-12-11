@@ -7,13 +7,13 @@
 Software engineer with 5+ years building high-traffic web products and end-to-end platforms. I take a problem from requirements to production: I design the architecture, write the code, lead the team and work directly with the client. I also bring generative AI (RAG, MCP, agents) into the products I build and into how my team ships software.
 
 ### 💡 Core skills
-Frontend: React, Next.js (SSR, React Server Components), TypeScript, Microfrontends
-Backend: Node.js, NestJS, Fastify, Express, REST APIs
-Data: PostgreSQL, SQL Server, MongoDB, Firebase
-Applied AI: LLMs, RAG, MCP, AI agent architecture (hooks, subagents, skills, quality gates)
-Cloud & DevOps: AWS (EC2, S3, Lambda, ECS, ECR), Docker, GitHub Actions, Azure Pipelines
-Practices: TDD, automated testing, Clean Architecture
-Business: tech leadership, technical pre-sales, estimation, Forward Deployed Engineering
+- Frontend: React, Next.js (SSR, React Server Components), TypeScript, Microfrontends
+- Backend: Node.js, NestJS, Fastify, Express, REST APIs
+- Data: PostgreSQL, SQL Server, MongoDB, Firebase
+- Applied AI: LLMs, RAG, MCP, AI agent architecture (hooks, subagents, skills, quality gates)
+- Cloud & DevOps: AWS (EC2, S3, Lambda, ECS, ECR), Docker, GitHub Actions, Azure Pipelines
+- Practices: TDD, automated testing, Clean Architecture
+- Business: tech leadership, technical pre-sales, estimation, Forward Deployed Engineering
 
 ### 🏆 Impact
 - Azul Brazilian Airlines: built Next.js apps with SSR and Server Components (Azul Profile, Clube Azul) serving ~30k visits per hour on ordinary days, plus an AEM component library that lets business teams publish pages without a deploy.

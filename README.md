@@ -8,10 +8,10 @@ Software engineer with 5+ years building high-traffic web products and end-to-en
 
 ### 💡 Core skills
 - Frontend: React, Next.js (SSR, React Server Components), TypeScript, Microfrontends
-- Backend: Node.js, NestJS, Fastify, Express, REST APIs
+- Backend: Node.js (Express, Fastify, NestJS), Go
 - Data: PostgreSQL, SQL Server, MongoDB, Firebase
 - Applied AI: LLMs, RAG, MCP, AI agent architecture (hooks, subagents, skills, quality gates)
-- Cloud & DevOps: AWS (EC2, S3, Lambda, ECS, ECR), Docker, GitHub Actions, Azure Pipelines
+- Cloud & DevOps: AWS, Azure, Docker, GitHub Actions, Azure Pipelines
 - Practices: TDD, automated testing, Clean Architecture
 - Business: tech leadership, technical pre-sales, estimation, Forward Deployed Engineering
 

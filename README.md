@@ -2,7 +2,7 @@
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-### 🚀 Forward Deployed Engineer | Senior Full Stack: React · Next.js · Node.js · TypeScript | Applied AI
+### 🚀 Forward Deployed Engineer | Senior Full Stack | Applied AI
 
 Software engineer with 5+ years building high-traffic web products and end-to-end platforms. I take a problem from requirements to production: I design the architecture, write the code, lead the team and work directly with the client. I also bring generative AI (RAG, MCP, agents) into the products I build and into how my team ships software.
 

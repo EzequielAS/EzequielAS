@@ -33,13 +33,13 @@
         </div>
       </div>
 
-<pre><div class="stdin"><span class="ps1-path">ezequielas@metrics</span>:<span class="ps1-location">~</span># locale</div><div class="stdout"><b>TYPESCRIPT  </b> [#################   ] 83.75%
-<b>GO          </b> [###                 ] 10.80%
-<b>PYTHON      </b> [#                   ] 1.82 %
+<pre><div class="stdin"><span class="ps1-path">ezequielas@metrics</span>:<span class="ps1-location">~</span># locale</div><div class="stdout"><b>TYPESCRIPT  </b> [#################   ] 83.46%
+<b>GO          </b> [###                 ] 11.11%
+<b>PYTHON      </b> [#                   ] 1.81 %
 <b>JINJA       </b> [#                   ] 1.52 %
 <b>SHELL       </b> [#                   ] 0.71 %
 <b>JAVASCRIPT  </b> [#                   ] 0.48 %
-<b>CSS         </b> [#                   ] 0.48 %
+<b>CSS         </b> [#                   ] 0.47 %
 <b>HTML        </b> [#                   ] 0.44 %
 </div>
 
